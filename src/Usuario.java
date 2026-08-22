@@ -1,7 +1,7 @@
 abstract class Usuario {
     public String Nome;
     public String Email;
-    protected String Senha;
+    private String Senha;
 
     public Usuario()
     {
@@ -11,15 +11,20 @@ abstract class Usuario {
 
     }
 
-    public String GetSenha()
+    public void AlterarSenha(String senha)
     {
-        return Senha;
+        this.Senha = senha;
     }
 
-    public void AlterarSenha(String novaSenha)
+    public void Login()
     {
-        Senha = novaSenha;
+        IO.println(String.format("Fazendo login no sistema."));
     }
 
-    public abstract void acessarSistema();
+    public void Logout()
+    {
+        IO.println(String.format("Fazendo logout no sistema."));
+    }
+
+    public abstract void AcessarSistema();
 }

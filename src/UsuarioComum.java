@@ -1,8 +1,7 @@
 public class UsuarioComum extends Usuario{
 
-    public void acessarSistema()
+    public void AcessarSistema()
     {
-        IO.println(String.format("nome -" + Nome));
         IO.println(String.format("Acessando Sistema como usuario comum"));
     }
 }
