@@ -1,13 +1,13 @@
-abstract class Usuario {
+class Usuario {
     public String Nome;
     public String Email;
     private String Senha;
 
-    public Usuario()
+    public Usuario(String nome, String email, String senha)
     {
-        Nome = "Rafael";
-        Email = "rnl@cesar.org.br";
-        Senha = "12345678";
+        this.Nome = nome;
+        this.Email = email;
+        this.Senha = senha;
 
     }
 
@@ -26,5 +26,4 @@ abstract class Usuario {
         IO.println(String.format("Fazendo logout no sistema."));
     }
 
-    public abstract void AcessarSistema();
 }

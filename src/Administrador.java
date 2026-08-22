@@ -1,9 +1,7 @@
 public class Administrador extends Usuario {
 
-    public void AcessarSistema()
+    public Administrador(String nome, String email)
     {
-        IO.println(String.format("Acessando Sistema como administrador"));
+        super(nome, email, "12345678");
     }
-
-
 }
