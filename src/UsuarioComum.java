@@ -1,9 +1,7 @@
 public class UsuarioComum extends Usuario{
-
-    private String cpf;
-    public  UsuarioComum()
+    @Override
+    public void acessarSistema()
     {
-        cpf = "999.999.999-99";
-        super("Rafael", "rnl@cesar.school", "12345678");
+        IO.println(String.format("Área do usuario comum."));
     }
 }

@@ -1,7 +1,8 @@
 public class Administrador extends Usuario {
 
-    public Administrador(String nome, String email)
+    @Override
+    public void acessarSistema()
     {
-        super(nome, email, "12345678");
+        IO.println(String.format("Painel administrativo."));
     }
 }
