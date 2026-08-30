@@ -4,7 +4,7 @@ class Cachorro extends Animal {
     {
         System.out.println("Mordendo!");
     }
-
+    
     @Override
     public void emitirSom() {
         System.out.println("Au au!");
